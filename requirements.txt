@@ -1,0 +1,2 @@
+numpy
+sounddevice  # apenas para --mic
